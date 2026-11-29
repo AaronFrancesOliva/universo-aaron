@@ -221,3 +221,8 @@
 10:08:00.839 nota del núcleo repintada
 10:08:01.237 datos leídos
 11:39:00.909 APP TRAYECTO pulsada
+11:56:26.376 ---- onload: empieza
+11:56:26.378 onload: vistas registradas ["jarvis-hud-diagnostico","jarvis-hud-nucleo","jarvis-hud-uned-izquierda","jarvis-hud-uned-derecha"]
+11:56:27.002 onLayoutReady
+11:56:27.002 nota del núcleo repintada
+11:56:27.415 datos leídos
