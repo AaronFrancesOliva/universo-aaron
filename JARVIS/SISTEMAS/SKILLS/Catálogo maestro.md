@@ -27,6 +27,8 @@ Inventario verificado el 2026-11-26. La parte A son skills **ya disponibles** en
 | `schedule`, `loop`, `update-config`, `plugin-authoring` | Claude Code | Workflow Automation |
 | `code-review`, `simplify`, `security-review` | Claude Code | Quality Assurance (solo código) |
 | Conectores: Gmail, Google Calendar, Google Drive, Claude Docs | claude.ai | Workflow Automation, Knowledge & Memory |
+| `diseno-interfaz-pro`, `escena-3d-web`, `app-finanzas-personales` (propias, 2026-11-29, en `~/.claude/skills/`) | Claude para Aaron | Editorial Design |
+| `accesibilidad-wcag22` (propia, 2026-11-29) | Claude para Aaron | Quality Assurance, Editorial Design |
 
 ## B · Candidatas externas (sin instalar)
 

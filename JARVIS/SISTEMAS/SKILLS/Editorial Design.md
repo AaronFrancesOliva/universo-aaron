@@ -22,6 +22,10 @@ Maquetación, jerarquía visual, diagramas, portadas y presentaciones. #revisar
 | Skill | Estado | Fuente |
 |---|---|---|
 | `artifact-design` / `artifact-diagramming` | instaladas | Claude Code |
+| `diseno-interfaz-pro` | creada (2026-11-29) | propia: resume `frontend-design` de anthropics/skills + Bringhurst + práctica de maquetación |
+| `escena-3d-web` | creada (2026-11-29) | propia: manual y ejemplos de three.js |
+| `accesibilidad-wcag22` | creada (2026-11-29) · también en [[Quality Assurance]] | propia: W3C WAI (WCAG 2.2), WebAIM |
+| `app-finanzas-personales` | creada (2026-11-29) | propia: patrones de apps de gastos publicadas |
 | theme-factory | descartada (B) | anthropics/skills |
 | canvas-design | descartada (C) | anthropics/skills |
 | brand-guidelines | descartada (D) | anthropics/skills |
