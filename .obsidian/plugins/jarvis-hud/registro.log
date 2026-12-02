@@ -231,3 +231,17 @@
 19:48:05.739 onLayoutReady
 19:48:05.740 nota del núcleo repintada
 19:48:06.158 datos leídos
+19:06:52.622 ---- onload: empieza
+19:06:52.625 onload: vistas registradas ["jarvis-hud-diagnostico","jarvis-hud-nucleo","jarvis-hud-uned-izquierda","jarvis-hud-uned-derecha"]
+19:06:53.236 onLayoutReady
+19:06:53.236 nota del núcleo repintada
+19:06:53.652 datos leídos
+19:08:55.753 MODO UNED pulsado: activo=true submodo=null
+19:08:55.753 abrirModo UNED
+19:08:55.753 cargar jarvis-hud-uned-izquierda: antes vista=empty clase=Vr nuestra=false
+19:08:55.765 onOpen jarvis-hud-uned-izquierda: montada
+19:08:55.785 cargar jarvis-hud-uned-izquierda: después vista=jarvis-hud-uned-izquierda clase=t nuestra=true
+19:08:55.807 cargar jarvis-hud-uned-derecha: antes vista=empty clase=Vr nuestra=false
+19:08:55.811 onOpen jarvis-hud-uned-derecha: montada
+19:08:55.812 cargar jarvis-hud-uned-derecha: después vista=jarvis-hud-uned-derecha clase=t nuestra=true
+19:08:58.322 MODO UNED pulsado: activo=true submodo=UNED
