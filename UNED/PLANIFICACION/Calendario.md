@@ -96,7 +96,7 @@ Convocatoria **ordinaria** (según el cronograma de FSD): **1.ª semana del 25 a
 - [ ] Decidir en qué semana se examina cada asignatura y mirar la sede que publique el centro de Las Palmas [fecha:: 2027-01-10]
 - [x] FSD: entregar la PEC 1 (antes del 28 nov; hora no publicada) [fecha:: 2026-11-27] (entregada el 27 nov)
 - [ ] GEI: tener estudiados los temas 1-8 [fecha:: 2026-12-03]
-- [ ] GEI: hacer la PEC 1 (un intento de 2 h; cierra a las 22:59 de Canarias) [fecha:: 2026-12-07]
+- [x] GEI: hacer la PEC 1 (un intento de 2 h; cierra a las 22:59 de Canarias) [fecha:: 2026-12-07] (hecha el 7 dic a las 11:41)
 - [ ] LED: hacer la Práctica aplicada 1, «El juego lógico» (plazo estricto; cierra a las 22:59 de Canarias) [fecha:: 2026-12-13] #revisar
 - [ ] GEI: tener estudiados los temas 9-14 [fecha:: 2027-01-07]
 - [ ] Tu primer crédito: cuestionarios de los módulos 1-6, autoevaluación y cuestionario final (cierran a las 22:59 de Canarias) [fecha:: 2027-01-08]

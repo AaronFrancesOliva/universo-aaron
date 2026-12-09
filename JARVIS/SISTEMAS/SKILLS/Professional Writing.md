@@ -2,7 +2,7 @@
 tipo: sistema-jarvis
 sistema: SKILLS
 estado: ok
-motivo: "docs instalada"
+motivo: "docs, doc-coauthoring y cv-programador instaladas"
 disparador: "a petición"
 alimenta: [UNED, AARON]
 conexiones:
@@ -24,6 +24,7 @@ Redacción técnica, académica, ejecutiva e institucional. #revisar
 | `anthropic-skills:docs` (Claude Docs) | instalada | Anthropic |
 | internal-comms | descartada (B) | anthropics/skills |
 | **doc-coauthoring** | **instalada 2026-11-26 (A, 78)** | anthropics/skills |
+| **cv-programador** | **creada 2026-12-07 (propia)** | propia; método de dabydat, varunr89, amanattar y Paramchoudhary + RenderCV y Canva. Ver [[CV - Investigación]] |
 | Content Research Writer | descartada (B; ideas para la skill propia de escritura) | ComposioHQ/awesome-claude-skills |
 
 ## Arquitectura
