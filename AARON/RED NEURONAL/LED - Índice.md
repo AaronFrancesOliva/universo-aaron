@@ -41,3 +41,7 @@ Lógica y Estructuras Discretas (71901037). Ficha de Aaron: [[Lógica y Estructu
 - "Ramas" de un árbol sintáctico = número de hojas = número de apariciones de letras y constantes (duda de la PEC-1, pregunta 2).
 - Erratas del texto: hay un hilo "ERRATAS TEXTO" en el foro de dudas generales. Se pide indicar la URL de la página.
 - Equipo docente: José Luis Fernández Vindel, Javier Olivares Romero y Jorge Pérez Martín. Tutor de Aaron: Pedro Ramón Almeida Benítez (Las Palmas). Unos 1500 alumnos.
+
+## Prácticas aplicadas (Ágora)
+- **Práctica 1, «El juego lógico»** (cierra el 13 dic 2026, plazo estricto): los pasos van en cadena con restricciones de acceso. Guía → *Test de reglas* (no evaluable; hay que **aprobarlo**) → foro *A: jugada hacia adelante* (marcar como realizado) → foro *B: jugada hacia atrás* (marcar como realizado) → *Test final (evaluable)*, **un solo intento**. En el test final, añade siempre al tableau las condiciones iniciales del tablero (11 y 44).
+- **Práctica 2**: empieza con la sesión del equipo docente en Teams del lun 14 dic 2026.

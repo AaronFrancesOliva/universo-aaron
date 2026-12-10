@@ -1,6 +1,6 @@
 ---
 tags: [planificacion, calendario]
-actualizado: 2026-10-23
+actualizado: 2026-12-09
 ---
 
 # Calendario académico 2026-27
@@ -39,22 +39,23 @@ actualizado: 2026-10-23
 ## Sesiones en directo del equipo docente
 
 - **FSD, canal de YouTube** ([enlace](https://www.youtube.com/c/FundamentosdeSistemasDigitalesUNED)): **17:00 de Canarias** (18:00 peninsular). Fechas: oct 5 (bienvenida, grabada), mar 13, lun 19, **jue 29** (pasada del lun 26; aviso del equipo docente del 19 oct) · nov mar 3 (el lun 2 es festivo), lun 9, 16, 23, 30 · dic mié 9, mié 16 · ene lun 11, lun 18. Antes de cada sesión se publica el ejercicio en el *Foro de consultas generales* (el del 13 oct es de funciones booleanas de 4 variables: canónicas, Karnaugh y solo NAND/NOR). Quedan grabadas.
-- **LED**: sesión de bienvenida en Teams el 6 oct (grabada, en la pestaña *Presentación*).
+- **LED**: sesión de bienvenida en Teams el 6 oct (grabada, en la pestaña *Presentación*). **Lun 14 dic**: «Reflexiones sobre el bloque de predicados + Inicio de la Práctica Aplicada 2», en Teams (enlace en el calendario de Ágora). Ágora la pone a las **09:19**; hora por confirmar (puede ser peninsular → 08:19 en Canarias). #revisar
 - **GEI**: 12 grabaciones AVIP en la sección *Grabaciones* del curso.
 
 ## Pruebas de evaluación continua (PEC)
 
 | Prueba | Abre (Canarias) | Cierra (Canarias) | Contenido | Peso |
 |---|---|---|---|---|
-| FSD PEC 1 | **vie 23 oct 2026, 06:00** (se publica el enunciado) | **antes del sáb 28 nov 2026** (hora no publicada) | Diseño + simulación de un circuito; la corrige el tutor. Notas: 11 dic | 10 % |
-| GEI PEC 1 | jue 3 dic 2026, 23:00 | **lun 7 dic 2026, 22:59** | 20 preguntas tipo test, temas 1-8. **Un solo intento, 2 h** desde que empiezas | 5 % |
-| FSD PEC 2 | 28 nov (cronograma) o 11 dic 2026 (página *Fechas de publicación*) | **dom 10 ene 2027, 22:55** | Diseño + simulación de un circuito. Notas: 20 ene | 10 % |
+| FSD PEC 1 | **vie 23 oct 2026, 06:00** (se publica el enunciado) | **antes del sáb 28 nov 2026** (hora no publicada) | Diseño + simulación de un circuito; la corrige el tutor. **Entregada el 27 nov** («Enviado para calificar»). Notas: 11 dic | 10 % |
+| GEI PEC 1 | jue 3 dic 2026, 23:00 | **lun 7 dic 2026, 22:59** | 20 preguntas tipo test, temas 1-8. **Un solo intento, 2 h** desde que empiezas. **Hecha el 7 dic: nota 95/100** | 5 % |
+| FSD PEC 2 | **abierta** (desde el 6 dic como tarde; aviso del equipo docente) | **dom 10 ene 2027, 22:55** | Diseño + simulación de un circuito. Enunciado 079 descargado el 9 dic en `PEC/` (lleva 555 astable). Notas: 20 ene | 10 % |
 | GEI PEC 2 | jue 7 ene 2027, 23:00 | **lun 11 ene 2027, 22:59** | 20 preguntas tipo test, temas 9-14. **Un solo intento, 2 h** | 5 % |
-| LED PEC (16 test) | abierta | **dom 24 ene 2027, 22:59** (confirmado: abiertos hasta el inicio de la 1.ª semana de exámenes) | PEC-1 a 4 lógica proposicional · PEC-5 a 8 lógica de predicados · PEC-9 a 12 conjuntos, relaciones y funciones · PEC-13 a 16 combinatoria, grafos y árboles | 30 % |
-| LED Práctica aplicada 1 («El juego lógico», juego de tablero) | **abierta** desde el vie 13 nov 2026, 00:00 peninsular (jue 12 nov, 23:00 de Canarias) | **dom 13 dic 2026, 22:59** (23:59 peninsular) | Plazo **estricto**. Leer primero la guía *El juego lógico: guía de la actividad*, que abre el *Foro de la práctica 1*. Incluye un test evaluable final. Fuente: aviso del equipo docente del 14 nov 2026 | parte del 10 % |
-| LED Práctica aplicada 2 | no publicado (la guía dice "principios de enero") | no publicado | Plazo **estricto** | parte del 10 % |
+| LED PEC (16 test) | abierta (a 9 dic: **0 de 16 hechos**) | **dom 24 ene 2027, 22:59** (confirmado: abiertos hasta el inicio de la 1.ª semana de exámenes) | PEC-1 a 4 lógica proposicional · PEC-5 a 8 lógica de predicados · PEC-9 a 12 conjuntos, relaciones y funciones · PEC-13 a 16 combinatoria, grafos y árboles | 30 % |
+| LED Práctica aplicada 1 («El juego lógico», juego de tablero) | **abierta** desde el vie 13 nov 2026, 00:00 peninsular (jue 12 nov, 23:00 de Canarias) | **dom 13 dic 2026, 22:59** (23:59 peninsular) | Plazo **estricto**. Leer primero la guía *El juego lógico: guía de la actividad*, que abre el *Foro de la práctica 1*. Incluye un test evaluable final. Fuente: aviso del equipo docente del 14 nov 2026. **Pasos en cadena** (cada uno desbloquea el siguiente): guía (hecho) → *Test de reglas* (no evaluable, hay que **aprobarlo**) → foro *A: jugada hacia adelante* (marcar como realizado) → foro *B: jugada hacia atrás* (marcar como realizado) → *Test final (evaluable)*, **un solo intento**. A 9 dic: solo la guía hecha | parte del 10 % |
+| LED Práctica aplicada 2 | **empieza el lun 14 dic 2026** (sesión en Teams del equipo docente; ver *Sesiones en directo*) | no publicado | Plazo **estricto** | parte del 10 % |
 
 > [!warning] Cosas por confirmar
+> - **Revisión de Ágora del 2026-12-09** (calificaciones y actividades de los cuatro cursos): GEI PEC 1 = 95/100; FSD PEC 1 sin nota (sale el 11 dic); FSD PEC 2 «No entregado»; LED: 0 de 16 test de la PEC y la práctica 1 sin empezar (solo la guía); Tu primer crédito: 0 de 8 cuestionarios.
 > - **Revisión de Ágora del 2026-11-28** (avisos, foros de tutoría, entregas y cuestionarios de GEI, FSD y LED). Lo nuevo es la Práctica aplicada 1 de LED. La Práctica 2 de LED no está publicada. Los enunciados de la PEC 2 de FSD siguen bloqueados. La PEC 1 de FSD consta como *Enviado para calificar* (27 nov, 11:07). Las fechas de las PEC de GEI coinciden con este calendario.
 > - **FSD**: las tareas de la PEC 1 y la PEC 2 no tienen fecha límite configurada en Ágora; las fechas solo están en el texto del enunciado. La PEC 2 dice que abre el "11/12/2025", seguramente una errata del curso pasado.
 > - **LED**: ~~¿cierran los test el 24 ene?~~ **Resuelto (2026-10-07)**: la página *Temario. Planificación* dice que los test "estarán abiertos hasta el inicio de la primera semana de exámenes"; "sin fecha de cierre durante el curso" significa que no hay plazos intermedios. Cada intento dura 150 min, hay 10 min de espera entre intentos, intentos ilimitados y cuenta la nota máxima de cada test. Lo que sigue sin fecha son las **prácticas aplicadas**: según el equipo docente en el foro de dudas (5 oct 2026), el curso pasado la 1.ª fue a mediados de noviembre y la 2.ª a mediados o finales de diciembre (al final se alargó hasta enero). Es solo orientativo. #revisar
@@ -97,7 +98,8 @@ Convocatoria **ordinaria** (según el cronograma de FSD): **1.ª semana del 25 a
 - [x] FSD: entregar la PEC 1 (antes del 28 nov; hora no publicada) [fecha:: 2026-11-27] (entregada el 27 nov)
 - [ ] GEI: tener estudiados los temas 1-8 [fecha:: 2026-12-03]
 - [x] GEI: hacer la PEC 1 (un intento de 2 h; cierra a las 22:59 de Canarias) [fecha:: 2026-12-07] (hecha el 7 dic a las 11:41)
-- [ ] LED: hacer la Práctica aplicada 1, «El juego lógico» (plazo estricto; cierra a las 22:59 de Canarias) [fecha:: 2026-12-13] #revisar
+- [ ] LED: hacer la Práctica aplicada 1, «El juego lógico»: test de reglas → foro A → foro B → test final (plazo estricto; cierra a las 22:59 de Canarias) [fecha:: 2026-12-13]
+- [ ] LED: sesión en Teams «Reflexiones sobre predicados + inicio de la Práctica 2» (hora por confirmar) [fecha:: 2026-12-14] #revisar
 - [ ] GEI: tener estudiados los temas 9-14 [fecha:: 2027-01-07]
 - [ ] Tu primer crédito: cuestionarios de los módulos 1-6, autoevaluación y cuestionario final (cierran a las 22:59 de Canarias) [fecha:: 2027-01-08]
 - [ ] FSD: entregar la PEC 2 (cierra a las 22:55 de Canarias) [fecha:: 2027-01-10]
