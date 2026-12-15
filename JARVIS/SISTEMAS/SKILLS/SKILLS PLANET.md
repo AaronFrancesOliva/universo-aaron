@@ -51,6 +51,9 @@ El estado de cada planeta indica cuánto está cubierto hoy: `ok` = hay skills i
 | 8 · Documentación (manual) | siguiente | — |
 | 9 · Mejora continua | pendiente | — |
 
+## Novedades
+- **2026-12-09**: Aaron instaló 12 plugins de claude.ai (humanizer, frontend-design, feature-dev, skill-creator, design, engineering, data, productivity, product-management, marketing, legal, sales), además de las skills de Anthropic sincronizadas (docx, pdf, pptx, xlsx, docs, deep-research…). Inventario y reglas de elección en [[Herramientas de Claude]] y [[Plugins de Claude]]. **humanizer** cubre ahora [[Human Writing]]. Falta pasarlos por la evaluación de la fase 2. #revisar
+
 ## Reglas
 - No se inventan skills: cada entrada del catálogo tiene su fuente (repositorio o skill instalada).
 - No se instala nada sin revisar el código y sin el permiso de Aaron.

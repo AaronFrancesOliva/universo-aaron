@@ -25,6 +25,7 @@ Esta carpeta es **mi memoria de conocimiento**: todo lo que he aprendido estudia
 | [[Planificación - Conocimiento]] | Lo que sé de Aaron y de cómo planificar con él |
 | [[GitHub - Proyectos de Aaron]] | Repositorios de Aaron en GitHubLocal: un nodo por proyecto (Aularis, CanvaDIOP, portafolio, CHILDREN'S, prueba de Edata, PGL de DAM), mapa de conexiones con la UNED y trayectoria DAW → DAM → UNED |
 | [[LinkedIn - Buenas prácticas]] · [[CV - Investigación]] | Cómo escribir el perfil de LinkedIn de un desarrollador (Acerca de, titular, perfil completo) y qué herramientas sirven |
+| [[Herramientas de Claude]] | Plugins, conectores y skills instalados y cuándo usar cada uno |
 | [[Método - Cómo trabajo]] | Herramientas y trucos técnicos (leer PDFs escaneados, correspondencias de páginas, permisos) |
 
 ## Registro
@@ -36,3 +37,4 @@ Esta carpeta es **mi memoria de conocimiento**: todo lo que he aprendido estudia
 - 2026-10-16: idea de proyecto [[Twinpos]] (TPV modular para pymes con plano 3D tipo gemelo digital), en `GITHUB/PERSONAL/`.
 - 2026-11-19: nuevo nodo [[UNED - Plan oficial del grado]] (para la app TRAYECTO): a Aaron le faltan 2 optativas (12 ECTS) en su plan.
 - 2026-12-07: nuevo nodo [[LinkedIn - Buenas prácticas]] (carpeta `CARRERA/`), al preparar el perfil de LinkedIn de Aaron.
+- 2026-12-14: nuevo nodo [[Herramientas de Claude]]: inventario de los 12 plugins de claude.ai (9 dic), los conectores y las skills.
