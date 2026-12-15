@@ -29,6 +29,9 @@ Inventario verificado el 2026-11-26. La parte A son skills **ya disponibles** en
 | Conectores: Gmail, Google Calendar, Google Drive, Claude Docs | claude.ai | Workflow Automation, Knowledge & Memory |
 | `diseno-interfaz-pro`, `escena-3d-web`, `app-finanzas-personales` (propias, 2026-11-29, en `~/.claude/skills/`) | Claude para Aaron | Editorial Design |
 | `accesibilidad-wcag22` (propia, 2026-11-29) | Claude para Aaron | Quality Assurance, Editorial Design |
+| 19 skills de [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT, commit 8660ace, 2026-12-15): `emil-design-eng`, `animate`, `choreograph`, `review-animations`, `prototype`, `break-ui`… | Emil Kowalski | Editorial Design |
+| `web-design-guidelines` ([vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills), commit 18e8440, 2026-12-15) | Vercel | Quality Assurance, Editorial Design |
+| `impeccable`, **solo guías** ([pbakaus/impeccable](https://github.com/pbakaus/impeccable) 4.13.16, Apache 2.0, 2026-12-15), sin su programa, hooks ni agentes | Paul Bakaus, adaptada por Claude | Editorial Design |
 
 ## B · Candidatas externas (sin instalar)
 

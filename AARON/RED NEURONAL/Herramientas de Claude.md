@@ -1,6 +1,6 @@
 ---
 tags: [red-neuronal, herramientas]
-actualizado: 2026-12-14
+actualizado: 2026-12-15
 ---
 
 # Herramientas de Claude (plugins, conectores y skills)
@@ -40,6 +40,7 @@ Los conectores que traen estos plugins (Slack, Notion, Linear, Salesforce, HubSp
 
 ## Skills
 - **Mías** (en `~/.claude/skills/`): `revision-documental`, `cv-programador`, `recursive-research`, `doc-coauthoring`, `brainstorming`, `verification-before-completion`, `writing-skills`, `diseno-interfaz-pro`, `accesibilidad-wcag22`, `escena-3d-web`, `app-finanzas-personales`.
+- **De diseño web, de terceros** (2026-12-15, en `~/.claude/skills/`, solo texto): `impeccable` (dirección de arte y crítica; sin motor ni hooks), `emil-design-eng` y 18 más de Emil Kowalski (animación y pulido), `web-design-guidelines` de Vercel (revisión final). Orden en una web: `brainstorming` → `impeccable` (new-work) → construir → `emil-design-eng`/`review-animations` → `web-design-guidelines` + `accesibilidad-wcag22`.
 - **De Anthropic** (sincronizadas desde claude.ai): `docx`, `pdf`, `pptx`, `xlsx`, `docs`, `deep-research`, `google-workspace`, `chrome-browser`, `built-in-browser`, `computer-use`, `morning`, `import-memory`, `skill-creator`.
 
 ## Reglas de elección

@@ -274,3 +274,13 @@
 13:04:59.132 onLayoutReady
 13:04:59.132 nota del núcleo repintada
 13:04:59.997 datos leídos
+15:55:15.342 ---- onload: empieza
+15:55:15.345 onload: vistas registradas ["jarvis-hud-diagnostico","jarvis-hud-nucleo","jarvis-hud-uned-izquierda","jarvis-hud-uned-derecha"]
+15:55:15.968 onLayoutReady
+15:55:15.968 nota del núcleo repintada
+15:55:16.385 datos leídos
+18:06:38.878 ---- onload: empieza
+18:06:38.880 onload: vistas registradas ["jarvis-hud-diagnostico","jarvis-hud-nucleo","jarvis-hud-uned-izquierda","jarvis-hud-uned-derecha"]
+18:06:39.318 onLayoutReady
+18:06:39.318 nota del núcleo repintada
+18:06:39.633 datos leídos
